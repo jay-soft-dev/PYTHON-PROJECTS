@@ -1,4 +1,4 @@
-# # --- Step 2 Mini Project: Student Profile & Marksheet Summary
+# --- Step 2 Mini Project: Student Profile & Marksheet Summary
 
 # # 1. Defining String     Variables
 # student_name = "Jay Pawar"
@@ -40,9 +40,9 @@
 # print("==================================================")
 
 # # 7. Data Types Verification
-# print("\n--- Data Types Used in this Project ---")
-# print("student_name type :", type(student_name))
-# print("roll_number type  :", type(roll_number))
-# print("total_marks type  :", type(total_marks))
-# print("is_passed type    :", type(is_passed))
-print("==================================================")
+# # print("\n--- Data Types Used in this Project ---")
+# # print("student_name type :", type(student_name))
+# # print("roll_number type  :", type(roll_number))
+# # print("total_marks type  :", type(total_marks))
+# # print("is_passed type    :", type(is_passed))
+# print("==================================================")
